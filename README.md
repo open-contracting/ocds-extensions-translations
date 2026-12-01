@@ -34,7 +34,7 @@ eval $(brew --prefix translate-toolkit)/libexec/bin/python -m pip install python
 
     This occurs automatically when using `--transifex-organization` and `--transifex-project` with the `extract` command.
 
-    For Crowdin, use `manage.py` from [data-support](https://github.com/open-contracting/data-support/blob/main/manage.py):
+    For Crowdin, use `manage.py` from [aviary](https://github.com/open-contracting/aviary/blob/main/manage.py):
 
     ```bash
     path/to/manage.py update-crowdinyml-files -p build/locale -d locale --ignore v1
